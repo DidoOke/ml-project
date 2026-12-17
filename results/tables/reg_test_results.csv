@@ -1,0 +1,2 @@
+Model,test_mae,test_mse,test_rmse,test_r2
+RandomForest,1.9529,9.44,3.0725,0.8599

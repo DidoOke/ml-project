@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/data/1IMPORTANT-PROJ/machin-learning-proj/ml-project/mlruns/554842205265556187/d659abb7310a471bb03112e9302d268b/artifacts
+end_time: 1797540737076
+entry_point_name: ''
+experiment_id: '554842205265556187'
+lifecycle_stage: active
+run_id: d659abb7310a471bb03112e9302d268b
+run_name: Lasso_L1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797540736726
+status: 3
+tags: []
+user_id: didoo

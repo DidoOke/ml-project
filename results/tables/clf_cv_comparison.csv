@@ -1,0 +1,6 @@
+Model,cv_accuracy,cv_precision_macro,cv_recall_macro,cv_f1_macro,cv_roc_auc_ovr
+RandomForest,0.8412,0.844,0.838,0.8385,0.9723
+XGBoost,0.8358,0.8363,0.8318,0.8323,0.968
+DecisionTree,0.7286,0.7234,0.7226,0.7228,0.8388
+LogisticRegression_L1,0.5758,0.5605,0.5658,0.5506,0.8725
+LogisticRegression_L2,0.574,0.5582,0.564,0.5486,0.8724

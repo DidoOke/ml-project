@@ -1,0 +1,8 @@
+NObeyesdad,count,mean,min,max,Female_pct,Male_pct
+Insufficient_Weight,267,17.39,13.0,19.08,63.3,36.7
+Normal_Weight,282,22.01,18.49,24.91,48.6,51.4
+Overweight_Level_I,276,25.96,22.83,28.77,52.5,47.5
+Overweight_Level_II,290,28.22,25.71,30.36,35.5,64.5
+Obesity_Type_I,351,32.26,29.91,35.17,44.4,55.6
+Obesity_Type_II,297,36.72,34.05,39.79,0.7,99.3
+Obesity_Type_III,324,42.27,36.77,50.81,99.7,0.3

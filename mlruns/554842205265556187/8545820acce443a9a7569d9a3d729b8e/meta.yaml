@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/data/1IMPORTANT-PROJ/machin-learning-proj/ml-project/mlruns/554842205265556187/8545820acce443a9a7569d9a3d729b8e/artifacts
+end_time: 1797540803576
+entry_point_name: ''
+experiment_id: '554842205265556187'
+lifecycle_stage: active
+run_id: 8545820acce443a9a7569d9a3d729b8e
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797540799619
+status: 3
+tags: []
+user_id: didoo

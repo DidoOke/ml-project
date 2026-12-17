@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/data/1IMPORTANT-PROJ/machin-learning-proj/ml-project/mlruns/554842205265556187/d23d24b9f3154fecaec9bc93a21b1516/artifacts
+end_time: 1797540735978
+entry_point_name: ''
+experiment_id: '554842205265556187'
+lifecycle_stage: active
+run_id: d23d24b9f3154fecaec9bc93a21b1516
+run_name: Ridge_L2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797540735629
+status: 3
+tags: []
+user_id: didoo

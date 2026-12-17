@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/data/1IMPORTANT-PROJ/machin-learning-proj/ml-project/mlruns/504526624177795351/6dca595f2be142adb1ee3d234935e4e0/artifacts
+end_time: 1797540710506
+entry_point_name: ''
+experiment_id: '504526624177795351'
+lifecycle_stage: active
+run_id: 6dca595f2be142adb1ee3d234935e4e0
+run_name: FINAL_TEST_RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797540710244
+status: 3
+tags: []
+user_id: didoo

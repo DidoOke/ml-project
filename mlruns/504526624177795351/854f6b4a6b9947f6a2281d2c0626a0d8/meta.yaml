@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/data/1IMPORTANT-PROJ/machin-learning-proj/ml-project/mlruns/504526624177795351/854f6b4a6b9947f6a2281d2c0626a0d8/artifacts
+end_time: 1797540664432
+entry_point_name: ''
+experiment_id: '504526624177795351'
+lifecycle_stage: active
+run_id: 854f6b4a6b9947f6a2281d2c0626a0d8
+run_name: LogisticRegression_L1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797540661669
+status: 3
+tags: []
+user_id: didoo

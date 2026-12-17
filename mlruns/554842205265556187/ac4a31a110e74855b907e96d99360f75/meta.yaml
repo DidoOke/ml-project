@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/data/1IMPORTANT-PROJ/machin-learning-proj/ml-project/mlruns/554842205265556187/ac4a31a110e74855b907e96d99360f75/artifacts
+end_time: 1797540734602
+entry_point_name: ''
+experiment_id: '554842205265556187'
+lifecycle_stage: active
+run_id: ac4a31a110e74855b907e96d99360f75
+run_name: LinearRegression_OLS
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797540733684
+status: 3
+tags: []
+user_id: didoo

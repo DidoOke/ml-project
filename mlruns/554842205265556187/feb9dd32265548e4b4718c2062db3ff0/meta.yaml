@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/data/1IMPORTANT-PROJ/machin-learning-proj/ml-project/mlruns/554842205265556187/feb9dd32265548e4b4718c2062db3ff0/artifacts
+end_time: 1797540752238
+entry_point_name: ''
+experiment_id: '554842205265556187'
+lifecycle_stage: active
+run_id: feb9dd32265548e4b4718c2062db3ff0
+run_name: DecisionTree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797540751860
+status: 3
+tags: []
+user_id: didoo

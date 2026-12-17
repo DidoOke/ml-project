@@ -1,0 +1,2 @@
+Model,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,test_roc_auc_ovr,obese_f1_t50,obese_f1_tuned,tuned_threshold
+RandomForest,0.8421,0.8429,0.8385,0.8381,0.9741,0.9362,0.9372,0.46
